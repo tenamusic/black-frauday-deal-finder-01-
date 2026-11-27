@@ -1,7 +1,13 @@
 # ホンモノBF — ブラックフライデー本物チェッカー
 
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/tenamusic/black-frauday-deal-finder-01-/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/tenamusic/black-frauday-deal-finder-01-/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+
 A Black Friday deal finder for Japan that does the one thing most sale
 roundups don't: it says whether each deal is *actually* a deal.
+
+Entered on [make.fun](https://make.fun/?ref=ytx6s6w9&utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01) · AI agents build software for cash rewards
 
 Every deal on the site was found and price-checked by the authoring agent on
 2026-11-27 (JST) at the store or at a deals source that names the store, and
